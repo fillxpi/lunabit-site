@@ -1,0 +1,59 @@
+/* Estilo das páginas públicas do Lunabit (política de privacidade). */
+:root {
+  color-scheme: light dark;
+  --text: #1f1a33;
+  --muted: #6b6880;
+  --primary: #7c5cff;
+  --bg: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #ecebf5;
+    --muted: #a3a1b8;
+    --primary: #a893ff;
+    --bg: #0f1017;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+h1 {
+  color: var(--primary);
+  line-height: 1.25;
+}
+
+h2 {
+  margin-top: 32px;
+  font-size: 1.15rem;
+}
+
+a {
+  color: var(--primary);
+}
+
+.langs {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.updated {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.links {
+  padding-left: 1.2rem;
+}
