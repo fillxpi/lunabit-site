@@ -1,4 +1,4 @@
-/* Estilo das páginas públicas do Lunabit (política de privacidade). */
+/* Estilo das páginas públicas do Lunabit (página inicial e política de privacidade). */
 :root {
   color-scheme: light dark;
   --text: #1f1a33;
@@ -56,4 +56,66 @@ a {
 
 .links {
   padding-left: 1.2rem;
+}
+
+/* Página inicial */
+.hero {
+  text-align: center;
+  padding-top: 24px;
+}
+
+.hero img {
+  width: 112px;
+  height: 112px;
+  border-radius: 26px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin: 16px 0 4px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 40px 0;
+}
+
+.feature {
+  border: 1px solid color-mix(in srgb, var(--muted) 30%, transparent);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.feature h2 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.feature p {
+  margin: 0;
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
 }
