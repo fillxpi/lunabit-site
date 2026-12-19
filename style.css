@@ -119,3 +119,52 @@ footer {
   font-size: 0.9rem;
   color: var(--muted);
 }
+
+/* Prints do app */
+.shots {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin: 40px -20px 0;
+  padding: 8px 20px 16px;
+}
+
+.shots figure {
+  flex: 0 0 200px;
+  margin: 0;
+  scroll-snap-align: center;
+  text-align: center;
+}
+
+.shots img {
+  width: 100%;
+  height: auto;
+  border-radius: 26px;
+  border: 6px solid #1f1a33;
+  box-shadow: 0 8px 24px rgba(31, 26, 51, 0.18);
+}
+
+.shots figcaption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+@media (min-width: 760px) {
+  main:has(.shots) {
+    max-width: 960px;
+  }
+
+  .shots {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow: visible;
+    margin: 40px 0 0;
+    padding: 8px 0;
+  }
+
+  .shots figure {
+    flex-basis: 240px;
+  }
+}
